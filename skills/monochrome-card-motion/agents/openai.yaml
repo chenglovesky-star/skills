@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monochrome Card Motion"
+  short_description: "Build monochrome rounded-card grids and loopable motion graphics"
+  default_prompt: "Create a monochrome rounded-card grid visual and an optional loopable animation from this brief:"
