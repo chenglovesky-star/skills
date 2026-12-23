@@ -7,6 +7,7 @@
 | 技能 | 作用 |
 | --- | --- |
 | [monochrome-card-motion](skills/monochrome-card-motion/) | 生成暖灰色、黑白圆角卡片网格，以及可循环的卡片动效；也能把一个 Git 仓库的信息转成同样风格的卡片 |
+| [x-profile-popout](skills/x-profile-popout/) | 把 X 主页截图和人像做成竖屏宣传片，镜头跟着蓝 V 踩字、跳过互动栏，最后人物探出相框 |
 
 ## monochrome-card-motion
 
@@ -70,3 +71,17 @@ python3 scripts/render_video.py \
 ```
 
 更多用法见 [skills/monochrome-card-motion/SKILL.md](skills/monochrome-card-motion/SKILL.md)，视觉规范见 [references/style-guide.md](skills/monochrome-card-motion/references/style-guide.md)。
+
+## x-profile-popout
+
+[技能说明](skills/x-profile-popout/SKILL.md) · [配置和图层](skills/x-profile-popout/references/profile.md)
+
+准备 X 主页顶部、帖子正文、完整照片与互动栏的截图。相邻截图保留一段相同内容，便于对齐。也可以直接提供人像原片。已确认认证的账号使用蓝 V，其他账号使用蓝色星标。
+
+安装技能后，附上素材并输入以下请求。
+
+> 用 $x-profile-popout 把我的主页截图和人像做成 16 秒的竖屏宣传片。让蓝 V 跳过互动栏，再让人物从照片里探出来。
+
+默认输出 1080 × 1920、60 帧/秒的 MP4、出框特写、封面和可编辑的 Remotion 工程。人物出框使用照片分层合成。
+
+本地渲染需要 Node.js、npm、FFmpeg、ffprobe 和装有 Pillow、NumPy、OpenCV 的 Python。macOS 可用 Swift 和 Vision 自动抠像，其他系统可用透明 PNG 或人像蒙版。个人预设和成片保存在本机。

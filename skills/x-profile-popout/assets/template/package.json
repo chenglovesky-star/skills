@@ -1,0 +1,24 @@
+{
+  "name": "x-profile-popout",
+  "version": "1.0.0",
+  "description": "蓝 V 与照片出框",
+  "scripts": {
+    "start": "remotion studio src/Root.jsx",
+    "test": "node tools/render.cjs --draft",
+    "render": "node tools/render.cjs",
+    "draft": "node tools/render.cjs --draft"
+  },
+  "keywords": [],
+  "author": "",
+  "devDependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/media": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
